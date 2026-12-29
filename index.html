@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#6b2438"><link rel="manifest" href="manifest.json">
+<title>£Nagad — College Demo Wallet</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand">£Nagad <small>COLLEGE DEMO · NOT A REAL PAYMENT SERVICE</small></div><button id="logout" class="ghost hidden">লগআউট</button></header>
+<main>
+<section id="login" class="panel narrow">
+<h1>ডেমো ওয়ালেটে প্রবেশ</h1><p class="muted">শুধু অনুমোদিত টেস্ট নম্বর ব্যবহার করুন।</p>
+<label>মোবাইল নম্বর<input id="phone" inputmode="numeric" placeholder="01700000001"></label>
+<label>ডেমো PIN<input id="pin" type="password" inputmode="numeric" placeholder="1234"></label>
+<button id="loginBtn">লগইন</button><p id="loginMsg" class="msg"></p>
+<p class="hint">টেস্ট নম্বর ও PIN README ফাইলে দেওয়া আছে।</p>
+</section>
+<section id="wallet" class="hidden">
+<div class="balance panel"><span>ডেমো ওয়ালেট ব্যালেন্স</span><strong id="balance">৳0.00</strong><small>এটি কাল্পনিক ব্যালেন্স — বাস্তব টাকা নয়</small></div>
+<div class="panel">
+<h2>টাকা পাঠান (ডেমো)</h2>
+<label>প্রাপকের টেস্ট নম্বর<input id="toPhone" inputmode="numeric" placeholder="01700000002"></label>
+<label>পরিমাণ (৳)<input id="amount" type="number" min="1" step="1" placeholder="100"></label>
+<label>আপনার PIN<input id="sendPin" type="password" inputmode="numeric" placeholder="PIN"></label>
+<button id="sendBtn">ডেমো টাকা পাঠান</button><p id="sendMsg" class="msg"></p>
+</div>
+<div class="panel"><h2>লেনদেনের ইতিহাস</h2><div id="history" class="history">এখনও কোনো লেনদেন নেই।</div></div>
+</section>
+</main>
+<footer>শিক্ষামূলক স্যান্ডবক্স · কোনো ব্যাংক, নগদ বা পেমেন্ট নেটওয়ার্কের সঙ্গে সংযুক্ত নয়।</footer>
+<script src="app.js"></script>
+</body></html>

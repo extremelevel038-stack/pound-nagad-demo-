@@ -1,0 +1,9 @@
+{
+  "name": "£Nagad College Demo Wallet",
+  "short_name": "£Nagad Demo",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f4f1f2",
+  "theme_color": "#6b2438",
+  "icons": []
+}

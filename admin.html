@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#6b2438"><title>£Nagad Demo Admin</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="brand">£Nagad <small>DEMO ADMIN PANEL</small></div><a class="ghost link" href="index.html">ওয়ালেট অ্যাপ</a></header>
+<main><section class="panel narrow"><h1>অ্যাডমিন লগইন</h1><label>Admin PIN<input id="adminPin" type="password" placeholder="Admin PIN"></label><button id="adminLogin">প্রবেশ</button><p id="adminMsg" class="msg"></p></section>
+<section id="adminArea" class="hidden">
+<div class="panel"><h2>টেস্ট অ্যাকাউন্ট</h2><p class="muted">সর্বোচ্চ ৩টি অনুমোদিত নম্বর। এই ব্রাউজারের লোকাল ডেটাতেই সীমাবদ্ধ।</p><div id="users"></div>
+<h3>নতুন টেস্ট অ্যাকাউন্ট / ব্যালেন্স পরিবর্তন</h3>
+<label>নম্বর<input id="newPhone" inputmode="numeric" placeholder="01700000003"></label>
+<label>নাম<input id="newName" placeholder="Test User 3"></label>
+<label>ডেমো PIN<input id="newPin" value="1234" inputmode="numeric"></label>
+<label>প্রারম্ভিক ব্যালেন্স (৳)<input id="newBalance" type="number" min="0" value="1000"></label>
+<button id="addUser">অ্যাকাউন্ট যোগ / আপডেট</button><p id="userMsg" class="msg"></p></div>
+<div class="panel"><h2>সাম্প্রতিক ডেমো লেনদেন</h2><div id="adminHistory"></div><button class="danger" id="reset">সব ডেমো ডেটা রিসেট</button></div>
+</section></main><footer>Admin demo only · বাস্তব আর্থিক ব্যবহারের জন্য নয়।</footer><script src="common.js"></script><script src="admin.js"></script></body></html>
